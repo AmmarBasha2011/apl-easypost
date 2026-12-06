@@ -1,0 +1,20 @@
+{
+  "name": "easypost",
+  "package": "easypost",
+  "version": "1.0.0",
+  "title": "مكتبة easypost — مكتبة easypost للغة APL للغة APL",
+  "description": "مكتبة easypost للغة APL. كلمات عربية للغة APL تلف حزمة easypost.",
+  "entry": "easypost_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "easypost"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "easypost"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-easypost"
+}
