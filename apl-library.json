@@ -3,7 +3,7 @@
  "package": "easypost",
  "version": "1.0.0",
  "title": "مكتبة easypost للغة APL",
- "description": "مكتبة easypost للغة APL. كلمات عربية للغة APL تلف حزمة easypost.",
+ "description": "الشحن عبر EasyPost بأسماء عربية: إرسال الطلبات وطرقها.",
  "entry": "easypost_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
